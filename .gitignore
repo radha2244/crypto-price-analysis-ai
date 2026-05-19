@@ -1,0 +1,14 @@
+myenv/
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.vscode/
+.idea/
+media/
+*.zip
+*.gz
+*.mp4
+*.csv
+SOURCE CODE/cryptobitcoin/assets/static/plugins/
+DATASETS/
